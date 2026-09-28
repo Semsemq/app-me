@@ -10,3 +10,12 @@ updates:
     allow:
       - dependency-name: "@metamask/*"
     versioning-strategy: "lockfile-only"
+    updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    allow:
+      - dependency-name: "@metamask/*"
+      - dependency-name: "@babel/helpers"
+      - dependency-name: "@babel/*"  # Allow all Babel packages
