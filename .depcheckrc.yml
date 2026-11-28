@@ -90,4 +90,7 @@ ignorePatterns:
   - '**/*.scss'
   # self-contained bundle used for testing
   - '**/send-eth-with-private-key-test/web3js.js'
-  - '**/send-eth-with-private-key-test/ethereumjs-tx.js'
+  - '**/send-eth-with-private-key-test/ethereumjs-tx.js'    allow:
+      - dependency-name: "@metamask/*"
+      - dependency-name: "fast-xml-parser"
+  
